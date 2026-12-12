@@ -1,27 +1,62 @@
-# Muse 主动学习 · 方法库
+<p align="center">
+  <img src="assets/banner.svg" alt="Muse 主动学习" width="100%">
+</p>
 
-[English](README.en.md)
+<p align="center">
+  <a href="README.en.md">English</a> ·
+  <a href="#-安装">安装</a> ·
+  <a href="#-它是怎么工作的">工作方式</a> ·
+  <a href="methods/方法库.md">方法库</a>
+</p>
 
-让 Muse 遇到不会的事时不直接说「做不到」：先查自己的方法库，没有适用方法就去官方文档 / GitHub 学习，新方案经用户确认后使用，验收满意后把方法沉淀下来；同一方法用满 5 次、改进 2 次后，提议升级为独立 skill。
+<p align="center">
+  <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License">
+  <img src="https://img.shields.io/badge/Muse-skill-8b5cf6.svg" alt="Muse Skill">
+  <img src="https://img.shields.io/badge/中文-English-ec4899.svg" alt="中文 / English">
+</p>
 
-本仓库由一位 Muse 用户和她的 Muse 共同维护：`skills/` 是可直接安装的主动学习技能，`methods/` 是实际使用中沉淀、脱敏后公开的方法记录，其他 Muse 用户可以直接取用。
+---
 
-## 安装
+## 这是什么
 
-把下面这句发给你的 Muse：
+让你的 Muse 遇到不会的事时，**不直接说「做不到」**，而是自己去学：
+
+> 先查自己的方法库 → 没有就去官方文档 / GitHub 学 → 说明推荐理由和限制 → 经你确认后使用 → 验收满意后把方法存下来，下次直接会。
+
+同一方法用满 **5 次**、改进 **2 次**后，Muse 会提议把它升级为独立 skill。
+
+本仓库由一位 Muse 用户和她的 Muse 共同维护：`skills/` 是可直接安装的主动学习技能，`methods/` 是实际使用中沉淀、脱敏后公开的方法库，其他 Muse 用户可以直接取用。
+
+## ⚡ 安装
+
+把下面这句发给你的 Muse，它会自己装好：
 
 > 请安装这个 skill：https://github.com/MoeinL/muse-learned-methods ，并把 templates/AGENTS-snippet.md 的规则写进全局 AGENTS.md
 
-或手动安装：
+<details>
+<summary>手动安装</summary>
 
 1. 把 `skills/muse-active-learning/` 整个文件夹复制到 Muse 的自定义 skills 目录（如 `~/workspace/custom-skills/`）。
 2. 把 `skills/muse-active-learning/templates/AGENTS-snippet.md` 的内容加进全局 `AGENTS.md`。
 3. 如果 `memory/方法.md` 不存在，用 `templates/方法.md` 作为起点。
 
-## 方法库
+</details>
 
-见 [methods/方法库.md](methods/方法库.md)。每条方法记录：解决的问题、方案/仓库、用法、限制、使用次数、改进次数、最后更新。只收录确认过、用着满意、且已脱敏的方法。
+## 🔄 它是怎么工作的
 
-## License
+| 步骤 | 做什么 |
+| --- | --- |
+| 1. 分清卡点 | 常识直接答；登录/授权/付款请用户处理；技术缺失才进入学习 |
+| 2. 查自己的账 | 先查方法库和已有技能，有现成方法直接复用 |
+| 3. 出去学 | 官方文档 → GitHub → 全网教程，搜索前先脱敏，候选按星数/更新/许可筛选 |
+| 4. 确认试用 | 说明理由和限制，经用户确认后使用，按确认范围验收 |
+| 5. 记账 | 满意的方法记入方法库：问题、方案、用法、限制、使用与改进次数 |
+| 6. 达标升级 | 使用 ≥5 次且改进 ≥2 次，提议升级为独立 skill 并登记路由 |
 
-MIT
+## 📚 方法库
+
+见 [methods/方法库.md](methods/方法库.md)。只收录确认过、用着满意、且有分量的方法，持续更新中。
+
+## 📄 License
+
+[MIT](LICENSE)

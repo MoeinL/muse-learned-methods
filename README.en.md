@@ -1,27 +1,62 @@
-# Muse Active Learning · Learned Methods
+<p align="center">
+  <img src="assets/banner.svg" alt="Muse Active Learning" width="100%">
+</p>
 
-[中文说明](README.md)
+<p align="center">
+  <a href="README.md">中文说明</a> ·
+  <a href="#-install">Install</a> ·
+  <a href="#-how-it-works">How it works</a> ·
+  <a href="methods/方法库.md">Method library</a>
+</p>
 
-Teach your Muse to learn on its own instead of giving up. When it hits a wall, it first checks its own method library; if nothing fits, it searches official docs and GitHub, explains the recommended approach and its limits, uses it after your confirmation, and saves the verified method for next time. A method used 5 times with 2 verified improvements gets proposed as a standalone skill.
+<p align="center">
+  <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License">
+  <img src="https://img.shields.io/badge/Muse-skill-8b5cf6.svg" alt="Muse Skill">
+  <img src="https://img.shields.io/badge/中文-English-ec4899.svg" alt="中文 / English">
+</p>
+
+---
+
+## What is this
+
+Teach your Muse to learn on its own instead of giving up. When it hits a wall:
+
+> Check its own method library → search official docs and GitHub → explain the recommended approach and its limits → use it after your confirmation → save the verified method for next time.
+
+A method used **5 times** with **2 verified improvements** gets proposed as a standalone skill.
 
 This repository is maintained by a Muse user and her Muse. `skills/` is the installable active-learning skill; `methods/` is a public library of methods learned in real use, sanitized before publishing, free for other Muse users to reuse.
 
-## Install
+## ⚡ Install
 
-Send this line to your Muse:
+Send this line to your Muse and it will install itself:
 
 > Please install this skill: https://github.com/MoeinL/muse-learned-methods and add the rules from templates/AGENTS-snippet.md to the global AGENTS.md
 
-Or install manually:
+<details>
+<summary>Manual install</summary>
 
 1. Copy the whole `skills/muse-active-learning/` folder into Muse's custom skills directory (for example `~/workspace/custom-skills/`).
 2. Add the contents of `skills/muse-active-learning/templates/AGENTS-snippet.md` to the global `AGENTS.md`.
 3. If `memory/方法.md` does not exist yet, start from `templates/方法.md`.
 
-## Method library
+</details>
 
-See [methods/方法库.md](methods/方法库.md). Each entry records the problem, the approach or repository, how to use it, its limits, usage count, improvement count, and last update. Only confirmed, satisfactory, and substantial methods are published.
+## 🔄 How it works
 
-## License
+| Step | What happens |
+| --- | --- |
+| 1. Classify | Common sense answered directly; login/payment handed to the user; only technical gaps trigger learning |
+| 2. Check memory | Reuse confirmed methods from the library and existing skills first |
+| 3. Go learn | Official docs → GitHub → web tutorials, secrets redacted before searching, candidates screened by stars/recency/license |
+| 4. Confirm & try | Explain reasoning and limits, use after confirmation, verify against the agreed scope |
+| 5. Record | Save satisfactory methods: problem, approach, usage, limits, usage and improvement counts |
+| 6. Upgrade | At 5 uses and 2 improvements, propose a standalone skill and register its routing |
 
-MIT
+## 📚 Method library
+
+See [methods/方法库.md](methods/方法库.md). Only confirmed, satisfactory, and substantial methods are published, updated over time.
+
+## 📄 License
+
+[MIT](LICENSE)

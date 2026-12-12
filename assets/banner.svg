@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d5cff"/>
+      <stop offset="0.55" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#g)"/>
+  <circle cx="1050" cy="40" r="180" fill="#ffffff" opacity="0.12"/>
+  <circle cx="90" cy="300" r="140" fill="#ffffff" opacity="0.10"/>
+  <text x="600" y="140" text-anchor="middle" font-family="sans-serif" font-size="64" font-weight="bold" fill="#ffffff">Muse 主动学习</text>
+  <text x="600" y="205" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#f3e8ff">遇到不会的事，自己去学 · 学完沉淀成方法</text>
+  <text x="600" y="258" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#e9d5ff">Active Learning Skill &amp; Learned Methods Library</text>
+</svg>
