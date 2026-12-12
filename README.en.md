@@ -59,7 +59,6 @@ Send this line to your Muse and it will install itself:
 | --- | --- |
 | [muse-active-learning](skills/muse-active-learning/SKILL.md) | Active learning: check the method library first, learn from docs/GitHub when stuck, confirm, use, and record |
 | [muse-video-prompt](skills/muse-video-prompt/SKILL.md) | Video prompts: six-part template, multi-segment stitching, frame-extraction self-check |
-| [foreign-trade-outreach](skills/foreign-trade-outreach/SKILL.md) | Foreign-trade prospecting & outreach email: find candidates, research before writing, stage-based follow-up |
 
 ## 🎬 Video prompt library
 
