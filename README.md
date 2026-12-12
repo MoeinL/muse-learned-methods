@@ -68,6 +68,10 @@
 
 见 [methods/方法库.md](methods/方法库.md)。只收录确认过、用着满意、且有分量的方法，持续更新中。
 
+## 🤝 一起建设
+
+你学到的方法、好用的提示词、自己的技能，都欢迎投稿：Fork 后提交 Pull Request，或开 Issue 贴出来。格式与审核标准见 [贡献指南](CONTRIBUTING.md)。
+
 ## 📄 License
 
 [MIT](LICENSE)

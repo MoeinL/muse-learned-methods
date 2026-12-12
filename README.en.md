@@ -68,6 +68,10 @@ Send this line to your Muse and it will install itself:
 
 See [methods/方法库.md](methods/方法库.md). Only confirmed, satisfactory, and substantial methods are published, updated over time.
 
+## 🤝 Contribute
+
+Methods you've learned, prompts that work, skills of your own — all welcome. Fork and open a Pull Request, or post it in an Issue. See the [contribution guide](CONTRIBUTING.md) for formats and review standards.
+
 ## 📄 License
 
 [MIT](LICENSE)
