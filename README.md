@@ -8,7 +8,7 @@
 
 把下面这句发给你的 Muse：
 
-> 请安装这个 skill：<本仓库链接>，并把 templates/AGENTS-snippet.md 的规则写进全局 AGENTS.md
+> 请安装这个 skill：https://github.com/MoeinL/muse-learned-methods ，并把 templates/AGENTS-snippet.md 的规则写进全局 AGENTS.md
 
 或手动安装：
 
