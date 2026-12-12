@@ -53,6 +53,13 @@ Send this line to your Muse and it will install itself:
 | 5. Record | Save satisfactory methods: problem, approach, usage, limits, usage and improvement counts |
 | 6. Upgrade | At 5 uses and 2 improvements, propose a standalone skill and register its routing |
 
+## 🧩 Skills
+
+| Skill | Purpose |
+| --- | --- |
+| [muse-active-learning](skills/muse-active-learning/SKILL.md) | Active learning: check the method library first, learn from docs/GitHub when stuck, confirm, use, and record |
+| [muse-video-prompt](skills/muse-video-prompt/SKILL.md) | Video prompts: six-part template, multi-segment stitching, frame-extraction self-check |
+
 ## 📚 Method library
 
 See [methods/方法库.md](methods/方法库.md). Only confirmed, satisfactory, and substantial methods are published, updated over time.
