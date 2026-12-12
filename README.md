@@ -60,6 +60,10 @@
 | [muse-active-learning](skills/muse-active-learning/SKILL.md) | 主动学习：卡点先查方法库，没有就去官方文档/GitHub 学，确认后使用并沉淀 |
 | [muse-video-prompt](skills/muse-video-prompt/SKILL.md) | 视频提示词：六段式模板、分段拼接长片、抽帧自查 |
 
+## 🎬 视频提示词库
+
+[prompts/](prompts/README.md)：能直接抄的成品提示词，一镜到底、治愈萌宠、POV 生活流、口播、美食特写，持续更新。
+
 ## 📚 方法库
 
 见 [methods/方法库.md](methods/方法库.md)。只收录确认过、用着满意、且有分量的方法，持续更新中。

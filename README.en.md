@@ -60,6 +60,10 @@ Send this line to your Muse and it will install itself:
 | [muse-active-learning](skills/muse-active-learning/SKILL.md) | Active learning: check the method library first, learn from docs/GitHub when stuck, confirm, use, and record |
 | [muse-video-prompt](skills/muse-video-prompt/SKILL.md) | Video prompts: six-part template, multi-segment stitching, frame-extraction self-check |
 
+## 🎬 Video prompt library
+
+[prompts/](prompts/README.md): ready-to-copy finished prompts — one-take shots, healing pets, POV lifestyle, talking-head, food close-ups. Updated over time.
+
 ## 📚 Method library
 
 See [methods/方法库.md](methods/方法库.md). Only confirmed, satisfactory, and substantial methods are published, updated over time.
