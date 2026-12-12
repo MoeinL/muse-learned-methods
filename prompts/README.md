@@ -25,4 +25,35 @@
 | 史诗风光 | [大漠驼队](desert-caravan.md) | 16:9 |
 | 自然奇观 | [海底世界](undersea.md) | 16:9 |
 
+| 治愈氛围 | [雨窗列车](rain-window.md) | 9:16 |
+| 运动活力 | [街舞定格](street-dance.md) | 9:16 |
+| 带货种草 | [产品开箱](product-unbox.md) | 9:16 |
+| 美食特写 | [火焰炒锅](cooking-flame.md) | 9:16 |
+| 国风艺术 | [水墨山水](ink-painting.md) | 16:9 |
+| 科幻 | [空间站地球](space-station.md) | 16:9 |
+| 自然治愈 | [林间小鹿](forest-deer.md) | 16:9 |
+| 市井生活 | [公园棋局](old-man-chess.md) | 9:16 |
+| 美妆时尚 | [妆容变装](makeup-transform.md) | 9:16 |
+| 速度激情 | [山路漂移](car-drift.md) | 16:9 |
+| 治愈萌娃 | [宝宝大笑](baby-laugh.md) | 9:16 |
+| 国风意境 | [古寺晨钟](temple-bell.md) | 16:9 |
+| 运动活力 | [冲浪巨浪](surf-wave.md) | 16:9 |
+| 青春文艺 | [图书馆少女](library-girl.md) | 9:16 |
+| 科技趣味 | [机器人跳舞](robot-dance.md) | 9:16 |
+| 治愈氛围 | [秋日落叶](autumn-leaves.md) | 9:16 |
+| 市井生活 | [渔港清晨](fisherman-dawn.md) | 16:9 |
+| 浪漫唯美 | [婚纱转身](wedding-dress.md) | 9:16 |
+| 运动活力 | [夜跑城市](night-run.md) | 9:16 |
+| 匠人手作 | [陶艺拉坯](pottery-hands.md) | 9:16 |
+| 速度激情 | [单板腾空](snowboard-jump.md) | 16:9 |
+| 市井生活 | [菜市场清晨](market-morning.md) | 9:16 |
+| 文艺治愈 | [街头小提琴](violin-street.md) | 9:16 |
+| 自然奇观 | [沙漠星空](desert-stars.md) | 16:9 |
+| 治愈萌宠 | [猫狗朋友](cat-dog-friend.md) | 9:16 |
+| 科技工业 | [智能工厂](factory-robot-arm.md) | 16:9 |
+| 浪漫唯美 | [雨中撑伞](rain-umbrella.md) | 9:16 |
+| 史诗风光 | [草原奔马](horse-run.md) | 16:9 |
+| 生活仪式感 | [拉花拿铁](barista-latte.md) | 9:16 |
+| 节日氛围 | [孩童烟花](firework-kid.md) | 9:16 |
+
 用法：复制全文发给 Muse 生成；换人物、场景、台词时保持结构不变，人物描述各段逐字复用。
