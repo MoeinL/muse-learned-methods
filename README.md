@@ -59,6 +59,7 @@
 | --- | --- |
 | [muse-active-learning](skills/muse-active-learning/SKILL.md) | 主动学习：卡点先查方法库，没有就去官方文档/GitHub 学，确认后使用并沉淀 |
 | [muse-video-prompt](skills/muse-video-prompt/SKILL.md) | 视频提示词：六段式模板、分段拼接长片、抽帧自查 |
+| [foreign-trade-outreach](skills/foreign-trade-outreach/SKILL.md) | 外贸获客与开发信：找候选、先背调再按阶段写信、跟进节奏 |
 
 ## 🎬 视频提示词库
 
