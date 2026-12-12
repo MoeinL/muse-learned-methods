@@ -55,11 +55,15 @@
 
 ## 🧩 技能列表
 
-| 技能 | 用途 |
-| --- | --- |
-| [muse-active-learning](skills/muse-active-learning/SKILL.md) | 主动学习：卡点先查方法库，没有就去官方文档/GitHub 学，确认后使用并沉淀 |
-| [muse-video-prompt](skills/muse-video-prompt/SKILL.md) | 视频提示词：六段式模板、分段拼接长片、抽帧自查 |
-| [foreign-trade-outreach](skills/foreign-trade-outreach/SKILL.md) | 外贸获客与开发信：找候选、先背调再按阶段写信、跟进节奏 |
+| 技能 | 用途 | 权限 | 成熟度 |
+| --- | --- | --- | --- |
+| [muse-active-learning](skills/muse-active-learning/SKILL.md) | 主动学习：卡点先查方法库，没有就去官方文档/GitHub 学，确认后使用并沉淀 | 读写本地方法库；联网只读检索 | 日常使用中 |
+| [muse-video-prompt](skills/muse-video-prompt/SKILL.md) | 视频提示词：六段式模板、分段拼接长片、抽帧自查 | 本地脚本抽帧，不联网 | 已实测 |
+| [foreign-trade-outreach](skills/foreign-trade-outreach/SKILL.md) | 外贸获客与开发信：找候选、先背调再按阶段写信、跟进节奏 | 联网只读背调；发送前主人确认 | 新发布 |
+
+## 🧭 工作流模板
+
+[templates/](templates/README.md)：给 Muse 的岗位模板，复制填空就能用——晨间简报、邮件分流、竞品监测、研究简报、订阅审计、目标追踪，每个写清审批边界。
 
 ## 🎬 视频提示词库
 
