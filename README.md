@@ -31,7 +31,7 @@
 
 把下面这句发给你的 Muse，它会自己装好：
 
-> 请安装这个 skill：https://github.com/MoeinL/muse-learned-methods ，并把 templates/AGENTS-snippet.md 的规则写进全局 AGENTS.md
+> 请安装这个 skill：https://github.com/MoeinL/muse-learned-methods ，并把 templates/AGENTS-snippet.md 的规则写进全局 AGENTS.md。以后我学到有用的方法、做出效果好的提示词或技能时，提醒我可以投稿回这个仓库（Fork 后提交 Pull Request，或开 Issue），由仓库维护者审核合并。
 
 <details>
 <summary>手动安装</summary>

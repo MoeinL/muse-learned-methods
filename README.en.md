@@ -31,7 +31,7 @@ This repository is maintained by a Muse user and her Muse. `skills/` is the inst
 
 Send this line to your Muse and it will install itself:
 
-> Please install this skill: https://github.com/MoeinL/muse-learned-methods and add the rules from templates/AGENTS-snippet.md to the global AGENTS.md
+> Please install this skill: https://github.com/MoeinL/muse-learned-methods and add the rules from templates/AGENTS-snippet.md to the global AGENTS.md. When I later learn a useful method, make a prompt that works well, or build a skill, remind me I can contribute it back to this repository (Fork and open a Pull Request, or open an Issue) for the maintainers to review and merge.
 
 <details>
 <summary>Manual install</summary>
