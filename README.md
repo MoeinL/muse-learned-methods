@@ -61,6 +61,7 @@
 | [muse-video-prompt](skills/muse-video-prompt/SKILL.md) | 视频提示词：六段式模板、分段拼接长片、抽帧自查 | 本地脚本抽帧，不联网 | 已实测 |
 | [foreign-trade-outreach](skills/foreign-trade-outreach/SKILL.md) | 外贸获客与开发信：找候选、先背调再按阶段写信、跟进节奏 | 联网只读背调；发送前主人确认 | 新发布 |
 | [douyin-wechat-connect](skills/douyin-wechat-connect/SKILL.md) | Muse 对接抖音与微信：微信 ClawBot 官方通道、抖音读/发路线与限制 | 凭证进安全存储；写入逐项确认 | 新发布 |
+| [music-library](skills/music-library/SKILL.md) | 本地音乐曲库：合法音源聚合搜索、完整性校验、封面歌词归档 | 只用公开/CC 音源；本地落盘 | 新发布 |
 
 ## 🧭 工作流模板
 
