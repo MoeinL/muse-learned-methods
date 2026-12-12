@@ -62,6 +62,9 @@
 | [foreign-trade-outreach](skills/foreign-trade-outreach/SKILL.md) | 外贸获客与开发信：找候选、先背调再按阶段写信、跟进节奏 | 联网只读背调；发送前主人确认 | 新发布 |
 | [douyin-wechat-connect](skills/douyin-wechat-connect/SKILL.md) | Muse 对接抖音与微信：微信 ClawBot 官方通道、抖音读/发路线与限制 | 凭证进安全存储；写入逐项确认 | 新发布 |
 | [music-library](skills/music-library/SKILL.md) | 本地音乐曲库：合法音源聚合搜索、完整性校验、封面歌词归档 | 只用公开/CC 音源；本地落盘 | 新发布 |
+| [recent-research](skills/recent-research/SKILL.md) | 近 30 天全网动态调研：跨平台真实讨论、按互动评分、带引用简报 | 只读公开数据 | 新发布 |
+| [social-research](skills/social-research/SKILL.md) | 社媒研究：爆款挖掘、评论区痛点、竞品拆解、选题灵感 | 只读公开数据；付费接口先算账 | 新发布 |
+| [persona-distill](skills/persona-distill/SKILL.md) | 人物思维蒸馏：心智模型、决策启发式、表达风格提炼成顾问技能 | 只用公开材料；标注诚实边界 | 新发布 |
 
 ## 🧭 工作流模板
 
