@@ -19,13 +19,13 @@
 
 ## What is this
 
-**One line: a skill pack for Muse. Install it once and your Muse learns new abilities on its own, plus you get 13 ready-made skills, 50 video prompts, and 6 workflow templates.**
+**One line: a skill pack for Muse. Install it once and your Muse learns new abilities on its own, plus you get 15 ready-made skills, 64 video prompts, and 6 workflow templates.**
 
 No code, no computer needed. Send the install line below to your Muse and it installs everything itself.
 
 Core idea — **active learning**: instead of giving up, your Muse checks its method library → learns from official docs/GitHub → explains the approach and limits → uses it after your confirmation → saves the verified method for next time.
 
-What's inside: `skills/` 13 installable skills · `prompts/` 50 ready-to-copy video prompts · `templates/` 6 workflow templates · `methods/` public method library. No duplicates: each thing lives in one place, linked elsewhere.
+What's inside: `skills/` 15 installable skills · `prompts/` 64 ready-to-copy video prompts · `templates/` 6 workflow templates · `methods/` public method library. No duplicates: each thing lives in one place, linked elsewhere.
 
 ## ⚡ Install (one-shot)
 
@@ -80,6 +80,8 @@ Send this line to your Muse:
 | ✂️ [video-editing](skills/video-editing/SKILL.md) | Video editing: cuts, auto subtitles, transitions, vertical export | Own/licensed footage; local | New |
 | 🎵 [music-library](skills/music-library/SKILL.md) | Music library: legal sources, integrity check, cover/lyrics archive | Public/CC sources only | New |
 | ✨ [design-polish](skills/design-polish/SKILL.md) | UI polish: precise values for radius/shadow/motion/icons, self-check | Style details only | New |
+| ✅ [delivery-verification](skills/delivery-verification/SKILL.md) | Delivery verification: checklist, sweep every surface, pass/fail/cannot-tell | Read-only checks | New |
+| ✍️ [plain-writing](skills/plain-writing/SKILL.md) | Plain writing: diagnose AI-sounding patterns, keep facts and voice | Text only; facts unchanged | New |
 
 ### 💼 Business & connections
 
@@ -94,7 +96,7 @@ Send this line to your Muse:
 
 ## 🎬 Video prompt library
 
-[prompts/](prompts/README.md): 50 ready-to-copy prompts — one-take shots, healing pets, POV lifestyle, talking-head, food close-ups.
+[prompts/](prompts/README.md): 64 ready-to-copy prompts — one-take shots, healing pets, POV lifestyle, talking-head, food close-ups.
 
 ## 📚 Method library
 
