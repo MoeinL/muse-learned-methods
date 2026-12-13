@@ -77,6 +77,8 @@
 | [data-collection](skills/data-collection/SKILL.md) | 网页数据采集：公开页面批量抓取、结构化输出、价格竞品监控 | 只采公开数据；控制频率 | 新发布 |
 | [video-editing](skills/video-editing/SKILL.md) | 视频剪辑：拼接裁剪、自动字幕、转场配乐、竖屏成片导出 | 只剪自有/授权素材；本地处理 | 新发布 |
 | [design-polish](skills/design-polish/SKILL.md) | 界面设计打磨：精确数值治 AI 味，圆角/阴影/动效/图标规范与自检 | 只改样式细节 | 新发布 |
+| [muse-xkit](skills/muse-xkit/SKILL.md) | 免登录只读 X：读帖、评论、关键词搜索、趋势与中文热榜 | 只读公开通道；不登录不用 cookie | 已实测 |
+| [muse-skill-scout](skills/muse-skill-scout/SKILL.md) | 上 X 找被夸的技能仓库：验互动、核星数许可证、扫危险写法出报告 | 只读；绝不自动安装 | 新发布 |
 
 ## 🧭 工作流模板
 
@@ -88,7 +90,7 @@
 
 ## 📚 方法库
 
-见 [methods/方法库.md](methods/方法库.md)。只收录确认过、用着满意、且有分量的方法，持续更新中。已整合：[100 技能学习卡](methods/100技能学习卡.md)（9 大类 100 条速查卡）· [笔记全学习](methods/笔记全学习.md)（系统排错、验收打回、云编译日志等通用做法）。
+见 [methods/方法库.md](methods/方法库.md)。只收录确认过、用着满意、且有分量的方法，持续更新中。
 
 ## 📱 还可以建空间（没电脑也能用）
 
