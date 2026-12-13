@@ -56,4 +56,25 @@
 | 生活仪式感 | [拉花拿铁](barista-latte.md) | 9:16 |
 | 节日氛围 | [孩童烟花](firework-kid.md) | 9:16 |
 
+## 短剧（带记忆续集）
+
+每条 10 秒竖屏、强冲突开场、结尾留钩子，带人物设定卡。训练下来能出续集：把设定卡逐字复用、接上上一集结尾，人物不换脸、剧情不断。想一次出完整一集：选 6 条（或让 Muse 按钩子续写 6 段）合并成一条 60 秒。
+
+| 分类 | 提示词 | 画幅 |
+| --- | --- | --- |
+| 短剧·霸总 | [霸总初遇·撞进怀里](drama-bazong-meet.md) | 9:16 |
+| 短剧·霸总 | [霸总契约婚姻](drama-bazong-contract.md) | 9:16 |
+| 短剧·逆袭 | [逆袭宴会打脸](drama-nixi-banquet.md) | 9:16 |
+| 短剧·逆袭 | [逆袭王者归来](drama-nixi-return.md) | 9:16 |
+| 短剧·婆媳 | [婆媳敬茶立规矩](drama-poxi-tea.md) | 9:16 |
+| 短剧·婆媳 | [婆媳反将一军](drama-poxi-counter.md) | 9:16 |
+| 短剧·重生 | [重生醒来改命](drama-chongsheng-wake.md) | 9:16 |
+| 短剧·重生 | [重生复仇第一步](drama-chongsheng-revenge.md) | 9:16 |
+| 短剧·真假千金 | [真假千金身份揭晓](drama-qianjin-identity.md) | 9:16 |
+| 短剧·真假千金 | [真假千金认亲宴](drama-qianjin-return.md) | 9:16 |
+| 短剧·闪婚 | [闪婚民政局](drama-shanhun-registry.md) | 9:16 |
+| 短剧·闪婚 | [闪婚老公身份曝光](drama-shanhun-identity.md) | 9:16 |
+| 短剧·萌宝 | [天降萌宝认爹](drama-mengbao.md) | 9:16 |
+| 短剧·追妻 | [追妻火葬场](drama-zhuifu.md) | 9:16 |
+
 用法：复制全文发给 Muse 生成；换人物、场景、台词时保持结构不变，人物描述各段逐字复用。
