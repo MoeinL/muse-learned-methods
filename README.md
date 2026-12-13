@@ -5,7 +5,7 @@
 <p align="center">
   <a href="README.en.md">English</a> ·
   <a href="#-安装">安装</a> ·
-  <a href="#-它是怎么工作的">工作方式</a> ·
+  <a href="#-技能列表">技能列表</a> ·
   <a href="methods/方法库.md">方法库</a>
 </p>
 
@@ -19,34 +19,33 @@
 
 ## 这是什么
 
-**一句话：给 Muse 装的技能包。装上之后，你的 Muse 会自己学习新本事，还能直接用我们已经学好的 11 个技能、50 条视频提示词、6 个工作流模板。**
+**一句话：给 Muse 装的技能包。一键全装之后，你的 Muse 会自己学习新本事，还能直接用我们已经学好的 13 个技能、50 条视频提示词、6 个工作流模板。**
 
-不用懂代码，不用电脑。把下面安装那句话发给你的 Muse，它自己装好。装完这样用（直接照着说）：
+不用懂代码，不用电脑。把下面安装那句话发给你的 Muse，它自己装好。
 
 | 你说 | Muse 做 |
 | --- | --- |
 | 「帮我做个雪原列车的视频」 | 按六段式提示词工作流生成，抽帧自检 |
 | 「调研一下最近 30 天大家怎么看 X」 | 跨平台搜真实讨论，按互动评分出简报 |
+| 「去 X 上看看有什么好技能」 | 免登录搜 X，核星数和安全后出报告 |
 | 「蒸馏一个芒格给我」 | 提炼他的心智模型，做成顾问技能 |
-| 「帮我找美国的灯具进口商写开发信」 | 背调后按阶段写开发信，你确认才发 |
-| 「给我建一个音乐坞空间」 | 手机上搜歌听歌的空间，现场生成 |
 | 遇到它不会的事 | 自己去官方文档/GitHub 学，学会沉淀成方法 |
 
-核心机制是**主动学习**：遇到不会的事不直接说「做不到」，而是先查自己的方法库 → 没有就去学 → 说明理由和限制 → 经你确认后使用 → 验收满意后存下来，下次直接会。同一方法用满 **5 次**、改进 **2 次**后，提议升级为独立 skill。本仓库的技能就是这样一个个学出来的。
+核心机制是**主动学习**：遇到不会的事不直接说「做不到」，而是先查自己的方法库 → 没有就去学 → 说明理由和限制 → 经你确认后使用 → 验收满意后存下来，下次直接会。
 
-仓库里有什么：`skills/` 10 个可安装技能 · `prompts/` 50 条即抄即用视频提示词 · `templates/` 6 个工作流模板 · `methods/` 公开方法库。由一位 Muse 用户和她的 Muse 共同维护，你学到的好东西也能投稿回来（见文末）。
+仓库里有什么：`skills/` 13 个可安装技能 · `prompts/` 50 条即抄即用视频提示词 · `templates/` 6 个工作流模板 · `methods/` 公开方法库（含 100 技能学习卡、笔记全学习）。同一内容只留一份，其它地方只放链接。由一位 Muse 用户和她的 Muse 共同维护，你学到的好东西也能投稿回来（见文末）。
 
-## ⚡ 安装
+## ⚡ 安装（一键全装）
 
-把下面这句发给你的 Muse，它会自己装好：
+把下面这句发给你的 Muse，它会自己装好全部技能：
 
-> 请安装这个 skill：https://github.com/MoeinL/muse-learned-methods ，并把 templates/AGENTS-snippet.md 的规则写进全局 AGENTS.md。以后我学到有用的方法、做出效果好的提示词或技能时，提醒我可以投稿回这个仓库（Fork 后提交 Pull Request，或开 Issue），由仓库维护者审核合并。
+> 请一键全装这个技能包：https://github.com/MoeinL/muse-learned-methods 。把 skills/ 下全部技能装到我的 custom-skills 目录，把 templates/AGENTS-snippet.md 的规则写进全局 AGENTS.md，methods/ 里的 100 技能学习卡和笔记全学习作为参考，prompts/ 提示词库可以直接用。装完新开一个对话测一次触发词。以后我学到有用的方法、做出效果好的提示词或技能时，提醒我可以投稿回这个仓库（Fork 后提交 Pull Request，或开 Issue），由仓库维护者审核合并。
 
 <details>
 <summary>手动安装</summary>
 
-1. 把 `skills/muse-active-learning/` 整个文件夹复制到 Muse 的自定义 skills 目录（如 `~/workspace/custom-skills/`）。
-2. 把 `skills/muse-active-learning/templates/AGENTS-snippet.md` 的内容加进全局 `AGENTS.md`。
+1. 把 `skills/` 下每个技能文件夹复制到 Muse 的自定义 skills 目录（如 `~/workspace/custom-skills/`）。
+2. 把 `templates/AGENTS-snippet.md` 的内容加进全局 `AGENTS.md`。
 3. 如果 `memory/方法.md` 不存在，用 `templates/方法.md` 作为起点。
 
 </details>
@@ -64,21 +63,38 @@
 
 ## 🧩 技能列表
 
+### 📚 学习与找料
+
 | 技能 | 用途 | 权限 | 成熟度 |
 | --- | --- | --- | --- |
-| [muse-active-learning](skills/muse-active-learning/SKILL.md) | 主动学习：卡点先查方法库，没有就去官方文档/GitHub 学，确认后使用并沉淀 | 读写本地方法库；联网只读检索 | 日常使用中 |
-| [muse-video-prompt](skills/muse-video-prompt/SKILL.md) | 视频提示词：六段式模板、分段拼接长片、抽帧自查 | 本地脚本抽帧，不联网 | 已实测 |
-| [foreign-trade-outreach](skills/foreign-trade-outreach/SKILL.md) | 外贸获客与开发信：找候选、先背调再按阶段写信、跟进节奏 | 联网只读背调；发送前主人确认 | 新发布 |
-| [douyin-wechat-connect](skills/douyin-wechat-connect/SKILL.md) | Muse 对接抖音与微信：微信 ClawBot 官方通道、抖音读/发路线与限制 | 凭证进安全存储；写入逐项确认 | 新发布 |
-| [music-library](skills/music-library/SKILL.md) | 本地音乐曲库：合法音源聚合搜索、完整性校验、封面歌词归档 | 只用公开/CC 音源；本地落盘 | 新发布 |
-| [recent-research](skills/recent-research/SKILL.md) | 近 30 天全网动态调研：跨平台真实讨论、按互动评分、带引用简报 | 只读公开数据 | 新发布 |
-| [social-research](skills/social-research/SKILL.md) | 社媒研究：爆款挖掘、评论区痛点、竞品拆解、选题灵感 | 只读公开数据；付费接口先算账 | 新发布 |
-| [persona-distill](skills/persona-distill/SKILL.md) | 人物思维蒸馏：心智模型、决策启发式、表达风格提炼成顾问技能 | 只用公开材料；标注诚实边界 | 新发布 |
-| [data-collection](skills/data-collection/SKILL.md) | 网页数据采集：公开页面批量抓取、结构化输出、价格竞品监控 | 只采公开数据；控制频率 | 新发布 |
-| [video-editing](skills/video-editing/SKILL.md) | 视频剪辑：拼接裁剪、自动字幕、转场配乐、竖屏成片导出 | 只剪自有/授权素材；本地处理 | 新发布 |
-| [design-polish](skills/design-polish/SKILL.md) | 界面设计打磨：精确数值治 AI 味，圆角/阴影/动效/图标规范与自检 | 只改样式细节 | 新发布 |
-| [muse-xkit](skills/muse-xkit/SKILL.md) | 免登录只读 X：读帖、评论、关键词搜索、趋势与中文热榜 | 只读公开通道；不登录不用 cookie | 已实测 |
-| [muse-skill-scout](skills/muse-skill-scout/SKILL.md) | 上 X 找被夸的技能仓库：验互动、核星数许可证、扫危险写法出报告 | 只读；绝不自动安装 | 新发布 |
+| 🧠 [muse-active-learning](skills/muse-active-learning/SKILL.md) | 主动学习：卡点先查方法库，没有就去学，确认后使用并沉淀 | 读写本地方法库；联网只读检索 | 日常使用中 |
+| 🐦 [muse-xkit](skills/muse-xkit/SKILL.md) | 免登录只读 X：读帖、评论、关键词搜索、趋势与中文热榜 | 只读公开通道；不登录不用 cookie | 已实测 |
+| 🔭 [muse-skill-scout](skills/muse-skill-scout/SKILL.md) | 上 X 找被夸的技能仓库：验互动、核星数许可证、扫危险写法出报告 | 只读；绝不自动安装 | 新发布 |
+
+### 🔍 调研与采集
+
+| 技能 | 用途 | 权限 | 成熟度 |
+| --- | --- | --- | --- |
+| 🗓️ [recent-research](skills/recent-research/SKILL.md) | 近 30 天全网动态调研：跨平台真实讨论、按互动评分、带引用简报 | 只读公开数据 | 新发布 |
+| 📱 [social-research](skills/social-research/SKILL.md) | 社媒研究：爆款挖掘、评论区痛点、竞品拆解、选题灵感 | 只读公开数据；付费接口先算账 | 新发布 |
+| 🕸️ [data-collection](skills/data-collection/SKILL.md) | 网页数据采集：公开页面批量抓取、结构化输出、价格竞品监控 | 只采公开数据；控制频率 | 新发布 |
+| 🎭 [persona-distill](skills/persona-distill/SKILL.md) | 人物思维蒸馏：心智模型、决策启发式、表达风格提炼成顾问技能 | 只用公开材料；标注诚实边界 | 新发布 |
+
+### 🎬 内容创作
+
+| 技能 | 用途 | 权限 | 成熟度 |
+| --- | --- | --- | --- |
+| 🎥 [muse-video-prompt](skills/muse-video-prompt/SKILL.md) | 视频提示词：六段式模板、分段拼接长片、抽帧自查 | 本地脚本抽帧，不联网 | 已实测 |
+| ✂️ [video-editing](skills/video-editing/SKILL.md) | 视频剪辑：拼接裁剪、自动字幕、转场配乐、竖屏成片导出 | 只剪自有/授权素材；本地处理 | 新发布 |
+| 🎵 [music-library](skills/music-library/SKILL.md) | 本地音乐曲库：合法音源聚合搜索、完整性校验、封面歌词归档 | 只用公开/CC 音源；本地落盘 | 新发布 |
+| ✨ [design-polish](skills/design-polish/SKILL.md) | 界面设计打磨：精确数值治 AI 味，圆角/阴影/动效/图标规范与自检 | 只改样式细节 | 新发布 |
+
+### 💼 业务与连接
+
+| 技能 | 用途 | 权限 | 成熟度 |
+| --- | --- | --- | --- |
+| ✉️ [foreign-trade-outreach](skills/foreign-trade-outreach/SKILL.md) | 外贸获客与开发信：找候选、先背调再按阶段写信、跟进节奏 | 联网只读背调；发送前主人确认 | 新发布 |
+| 💬 [douyin-wechat-connect](skills/douyin-wechat-connect/SKILL.md) | Muse 对接抖音与微信：官方通道、读/发路线与限制 | 凭证进安全存储；写入逐项确认 | 新发布 |
 
 ## 🧭 工作流模板
 
@@ -86,23 +102,21 @@
 
 ## 🎬 视频提示词库
 
-[prompts/](prompts/README.md)：能直接抄的成品提示词，一镜到底、治愈萌宠、POV 生活流、口播、美食特写，持续更新。
+[prompts/](prompts/README.md)：50 条能直接抄的成品提示词，一镜到底、治愈萌宠、POV 生活流、口播、美食特写，持续更新。
 
 ## 📚 方法库
 
-见 [methods/方法库.md](methods/方法库.md)。只收录确认过、用着满意、且有分量的方法，持续更新中。
+见 [methods/方法库.md](methods/方法库.md)，含 [100 技能学习卡](methods/100技能学习卡.md) 和 [笔记全学习](methods/笔记全学习.md)。只收录确认过、用着满意、且有分量的方法，同一内容只留一份。
 
 ## 📱 还可以建空间（没电脑也能用）
 
-技能装好后，还可以让你的 Muse 把能力做成手机上能打开的空间。把下面任意一句发给它：
+技能装好后，还可以让你的 Muse 把能力做成手机上能打开的空间：
 
-- 「给我建一个视频提示词空间」——填人物/场景/节拍，实时拼成提示词，20 条示例可直接改
-- 「给我建一个音乐坞空间」——聚合免费合法音源，手机上搜歌听歌、收藏曲库
+- 「给我建一个视频提示词空间」——填人物/场景/节拍，实时拼成提示词
+- 「给我建一个音乐坞空间」——聚合免费合法音源，手机上搜歌听歌
 - 「给我建一个主动学习空间」——看方法库、使用次数和升级进度
-- 「给我建一个空间清理」——扫描可删文件，预览勾选进回收站，30 天可恢复
+- 「给我建一个空间清理」——扫描可删文件，预览勾选进回收站
 - 「给我建一个 Muse 仪表盘」——记忆、任务、项目、空间、技能一屏看清
-
-空间建在你自己的 Muse 里，数据也是你的；本仓库提供的是技能与方法，空间由你的 Muse 按技能现场生成。
 
 ## 🤝 一起建设
 
