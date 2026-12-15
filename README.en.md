@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="README.md">中文说明</a> ·
-  <a href="#-install-one-shot">Install</a> ·
-  <a href="#-skills">Skills</a> ·
+  <a href="#-install">Install</a> ·
+  <a href="#-how-it-works">How it works</a> ·
   <a href="methods/方法库.md">Method library</a>
 </p>
 
@@ -19,25 +19,25 @@
 
 ## What is this
 
-**One line: a skill pack for Muse. Install it once and your Muse learns new abilities on its own, plus you get 15 ready-made skills, 64 video prompts, and 6 workflow templates.**
+Teach your Muse to learn on its own instead of giving up. When it hits a wall:
 
-No code, no computer needed. Send the install line below to your Muse and it installs everything itself.
+> Check its own method library → search official docs and GitHub → explain the recommended approach and its limits → use it after your confirmation → save the verified method for next time.
 
-Core idea — **active learning**: instead of giving up, your Muse checks its method library → learns from official docs/GitHub → explains the approach and limits → uses it after your confirmation → saves the verified method for next time.
+A method used **5 times** with **2 verified improvements** gets proposed as a standalone skill.
 
-What's inside: `skills/` 15 installable skills · `prompts/` 64 ready-to-copy video prompts · `templates/` 6 workflow templates · `methods/` public method library. No duplicates: each thing lives in one place, linked elsewhere.
+This repository is maintained by a Muse user and her Muse. `skills/` holds 17 installable skills; `methods/` is a public library of methods learned in real use, sanitized before publishing, free for other Muse users to reuse.
 
-## ⚡ Install (one-shot)
+## ⚡ Install
 
-Send this line to your Muse:
+Send this line to your Muse and it will install itself:
 
-> Please install this whole skill pack in one go: https://github.com/MoeinL/muse-learned-methods . Install every skill under skills/ into my custom-skills directory, add the rules from templates/AGENTS-snippet.md to the global AGENTS.md, keep methods/ (100-skill learning cards and notes) as reference, and make prompts/ ready to use. Test a trigger phrase in a fresh chat afterwards. When I later learn a useful method, make a prompt that works well, or build a skill, remind me I can contribute it back to this repository (Fork and open a Pull Request, or open an Issue) for the maintainers to review and merge.
+> Please install this skill: https://github.com/MoeinL/muse-learned-methods and add the rules from templates/AGENTS-snippet.md to the global AGENTS.md. When I later learn a useful method, make a prompt that works well, or build a skill, remind me I can contribute it back to this repository (Fork and open a Pull Request, or open an Issue) for the maintainers to review and merge.
 
 <details>
 <summary>Manual install</summary>
 
-1. Copy each folder under `skills/` into Muse's custom skills directory (for example `~/workspace/custom-skills/`).
-2. Add the contents of `templates/AGENTS-snippet.md` to the global `AGENTS.md`.
+1. Copy the whole `skills/muse-active-learning/` folder into Muse's custom skills directory (for example `~/workspace/custom-skills/`).
+2. Add the contents of `skills/muse-active-learning/templates/AGENTS-snippet.md` to the global `AGENTS.md`.
 3. If `memory/方法.md` does not exist yet, start from `templates/方法.md`.
 
 </details>
@@ -55,56 +55,37 @@ Send this line to your Muse:
 
 ## 🧩 Skills
 
-### 📚 Learning & discovery
-
-| Skill | Purpose | Permissions | Maturity |
-| --- | --- | --- | --- |
-| 🧠 [muse-active-learning](skills/muse-active-learning/SKILL.md) | Active learning: check library first, learn when stuck, confirm, use, record | Local method library; read-only web | In daily use |
-| 🐦 [muse-xkit](skills/muse-xkit/SKILL.md) | Read X without login: posts, comments, keyword search, trends, Chinese hot list | Public read-only channels; no login/cookie | Tested |
-| 🔭 [muse-skill-scout](skills/muse-skill-scout/SKILL.md) | Find praised skill repos on X: verify engagement, stars, license, scan for risky code | Read-only; never auto-installs | New |
-
-### 🔍 Research & collection
-
-| Skill | Purpose | Permissions | Maturity |
-| --- | --- | --- | --- |
-| 🗓️ [recent-research](skills/recent-research/SKILL.md) | Last-30-days research across platforms, scored by engagement, cited brief | Public data, read-only | New |
-| 📱 [social-research](skills/social-research/SKILL.md) | Social research: viral posts, comment pain points, competitor teardown | Public data, read-only | New |
-| 🕸️ [data-collection](skills/data-collection/SKILL.md) | Web data collection: bulk public pages, structured output, price monitoring | Public data only; rate-limited | New |
-| 🎭 [persona-distill](skills/persona-distill/SKILL.md) | Distill a person's mental models and decision heuristics into an advisor skill | Public material only | New |
-
-### 🎬 Content creation
-
-| Skill | Purpose | Permissions | Maturity |
-| --- | --- | --- | --- |
-| 🎥 [muse-video-prompt](skills/muse-video-prompt/SKILL.md) | Video prompts: six-part template, multi-segment stitching, frame self-check | Local scripts; no network | Tested |
-| ✂️ [video-editing](skills/video-editing/SKILL.md) | Video editing: cuts, auto subtitles, transitions, vertical export | Own/licensed footage; local | New |
-| 🎵 [music-library](skills/music-library/SKILL.md) | Music library: legal sources, integrity check, cover/lyrics archive | Public/CC sources only | New |
-| ✨ [design-polish](skills/design-polish/SKILL.md) | UI polish: precise values for radius/shadow/motion/icons, self-check | Style details only | New |
-| ✅ [delivery-verification](skills/delivery-verification/SKILL.md) | Delivery verification: checklist, sweep every surface, pass/fail/cannot-tell | Read-only checks | New |
-| ✍️ [plain-writing](skills/plain-writing/SKILL.md) | Plain writing: diagnose AI-sounding patterns, keep facts and voice | Text only; facts unchanged | New |
-
-### 💼 Business & connections
-
-| Skill | Purpose | Permissions | Maturity |
-| --- | --- | --- | --- |
-| ✉️ [foreign-trade-outreach](skills/foreign-trade-outreach/SKILL.md) | Foreign-trade prospecting & outreach: research first, stage-based emails | Read-only research; confirm before sending | New |
-| 💬 [douyin-wechat-connect](skills/douyin-wechat-connect/SKILL.md) | Connect Douyin & WeChat: official routes and limits | Secure credential storage; confirm writes | New |
-
-## 🧭 Workflow templates
-
-[templates/](templates/README.md): copy-and-fill job templates — morning brief, email triage, competitor watch, research brief, subscription audit, goal tracking.
+| Skill | Purpose |
+| --- | --- |
+| [muse-active-learning](skills/muse-active-learning/SKILL.md) | Active learning: check the method library first, learn from docs/GitHub when stuck, confirm, use, and record |
+| [muse-video-prompt](skills/muse-video-prompt/SKILL.md) | Video prompts: six-part template, multi-segment stitching, frame-extraction self-check |
+| [foreign-trade-outreach](skills/foreign-trade-outreach/SKILL.md) | Foreign-trade prospecting & outreach email: find candidates, research before writing, stage-based follow-up |
+| [douyin-wechat-connect](skills/douyin-wechat-connect/SKILL.md) | Douyin & WeChat connection routes and limits |
+| [music-library](skills/music-library/SKILL.md) | Legal-source music search, completeness checks, cover/lyrics archiving |
+| [recent-research](skills/recent-research/SKILL.md) | Last-30-days cross-platform research with engagement scoring and cited briefs |
+| [social-research](skills/social-research/SKILL.md) | Social research: viral patterns, comment pain points, competitor teardown |
+| [persona-distill](skills/persona-distill/SKILL.md) | Distill a person's mental models and voice into an advisor skill |
+| [data-collection](skills/data-collection/SKILL.md) | Public web data collection, structured output, price/competitor monitoring |
+| [video-editing](skills/video-editing/SKILL.md) | Video editing: stitching, subtitles, transitions, vertical export |
+| [design-polish](skills/design-polish/SKILL.md) | Interface polish: exact values for radius/shadow/motion/icons, self-check |
+| [delivery-verification](skills/delivery-verification/SKILL.md) | Delivery verification: checklist, sweep every surface, pass/fail/cannot-tell per item |
+| [plain-writing](skills/plain-writing/SKILL.md) | Plain writing: diagnose AI-sounding patterns, cut filler, keep facts and voice |
+| [muse-xkit](skills/muse-xkit/SKILL.md) | Read-only X without login: posts, comments, keyword search, trends, Chinese hot lists |
+| [muse-skill-scout](skills/muse-skill-scout/SKILL.md) | Skill scouting: find praised skill repos, verify stars/license/red flags, ranked report, never auto-install |
+| [task-handoff](skills/task-handoff/SKILL.md) | Task handoff: one-page state sheet so long tasks survive chat switches without redoing or overturning settled decisions |
+| [content-repurpose](skills/content-repurpose/SKILL.md) | Repurpose one piece into short posts, voiceover scripts and long-form, facts strictly from the source |
 
 ## 🎬 Video prompt library
 
-[prompts/](prompts/README.md): 64 ready-to-copy prompts — one-take shots, healing pets, POV lifestyle, talking-head, food close-ups.
+[prompts/](prompts/README.md): ready-to-copy finished prompts — one-take shots, healing pets, POV lifestyle, talking-head, food close-ups. Updated over time.
 
 ## 📚 Method library
 
-See [methods/方法库.md](methods/方法库.md), including the 100-skill learning cards and full notes. Only confirmed, substantial methods; each lives in one place.
+See [methods/方法库.md](methods/方法库.md). Only confirmed, satisfactory, and substantial methods are published, updated over time.
 
 ## 🤝 Contribute
 
-Methods you've learned, prompts that work, skills of your own — all welcome. Fork and open a Pull Request, or post it in an Issue. See the [contribution guide](CONTRIBUTING.md).
+Methods you've learned, prompts that work, skills of your own — all welcome. Fork and open a Pull Request, or post it in an Issue. See the [contribution guide](CONTRIBUTING.md) for formats and review standards.
 
 ## 📄 License
 
