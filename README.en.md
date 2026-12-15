@@ -70,6 +70,7 @@ Send this line to your Muse and it will install itself:
 | [design-polish](skills/design-polish/SKILL.md) | Interface polish: exact values for radius/shadow/motion/icons, self-check |
 | [delivery-verification](skills/delivery-verification/SKILL.md) | Delivery verification: checklist, sweep every surface, pass/fail/cannot-tell per item |
 | [plain-writing](skills/plain-writing/SKILL.md) | Plain writing: diagnose AI-sounding patterns, cut filler, keep facts and voice |
+| [spec-interview](skills/spec-interview/SKILL.md) | Spec interview: one question at a time with a recommended answer before building | Asks only; never decides specs for the user | New |
 | [muse-xkit](skills/muse-xkit/SKILL.md) | Read-only X without login: posts, comments, keyword search, trends, Chinese hot lists |
 | [muse-skill-scout](skills/muse-skill-scout/SKILL.md) | Skill scouting: find praised skill repos, verify stars/license/red flags, ranked report, never auto-install |
 | [task-handoff](skills/task-handoff/SKILL.md) | Task handoff: one-page state sheet so long tasks survive chat switches without redoing or overturning settled decisions |
